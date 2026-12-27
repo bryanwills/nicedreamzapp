@@ -27,7 +27,7 @@ Protecting them needed a camera that could see at night. That needed a vision mo
 - **Upstream in Apple's MLX**: [Muse Glimmer (Meta) text model support](https://github.com/ml-explore/mlx-lm/pull/1710) merged into `ml-explore/mlx-lm` (+302 lines). Thanks to [@zcbenz](https://github.com/zcbenz) for the review and merge.
 - **[nemotron-omni-mlx](https://github.com/nicedreamzapp/nemotron-omni-mlx)**: first open Apple Silicon runtime for NVIDIA Nemotron Omni's vision and audio towers, **23/23 parity tests** against NVIDIA's PyTorch reference.
 - **[Agent-12](https://github.com/nicedreamzapp/agent12)**: a filesystem-judged local agent leaderboard, independently reproduced by [@galashko](https://github.com/galashko).
-- <!--APPS-LINE:START-->**Shipped apps**: 5 apps on the App Store and Google Play, **3,647 downloads** so far (2,316 App Store, 1,331 Google Play), 24 new on iPhone in the last week.<!--APPS-LINE:END-->
+- <!--APPS-LINE:START-->**Shipped apps**: 5 apps on the App Store and Google Play, **3,650 downloads** so far (2,319 App Store, 1,331 Google Play), 23 new on iPhone in the last week.<!--APPS-LINE:END-->
 
 ---
 
@@ -50,18 +50,18 @@ Android source ships in each repo's `android/` folder.
 ## 📊 APP STATS
 
 <!--APP-STATS:START-->
-> _Updated automatically **Dec 26, 2026** from Apple's sales reports and Google Play's install reports. Downloads are first-time App Store downloads (no updates or re-downloads) plus Google Play installs; Google runs about two weeks behind._
+> _Updated automatically **Dec 27, 2026** from Apple's sales reports and Google Play's install reports. Downloads are first-time App Store downloads (no updates or re-downloads) plus Google Play installs; Google runs about two weeks behind._
 
 | App | Live since | Downloads | App Store | Google Play | New on iPhone, last 7 days | App Store rating |
 |---|---|---:|---:|---:|---:|:---:|
-| **RealTime AI Cam** | Aug 2025 | **2,363** | 1,499 | 864 | 10 | ★ 4.8 (5) |
-| **RealTime Space** | Jul 2026 | **645** | 480 | 165 | 8 | ★ 4.2 (5) |
-| **Song Forge** | Jul 2026 | **504** | 228 | 276 | 4 | – |
+| **RealTime AI Cam** | Aug 2025 | **2,365** | 1,501 | 864 | 11 | ★ 4.8 (5) |
+| **RealTime Space** | Jul 2026 | **645** | 480 | 165 | 5 | ★ 4.2 (5) |
+| **Song Forge** | Jul 2026 | **505** | 229 | 276 | 5 | – |
 | **Brainforest** | Jul 2026 | **117** | 99 | 18 | 2 | ★ 5.0 (1) |
 | **Hive Strike** | Sep 2026 | **18** | 10 | 8 | 0 | – |
-| **Total** | | **3,647** | **2,316** | **1,331** | **24** | |
+| **Total** | | **3,650** | **2,319** | **1,331** | **23** | |
 
-**New iPhone downloads per week, last 8 weeks:** 47 → 81 → 59 → 42 → 56 → 52 → 51 → 24 (-27 vs the week before).
+**New iPhone downloads per week, last 8 weeks:** 62 → 77 → 48 → 41 → 63 → 48 → 46 → 23 (-23 vs the week before).
 <!--APP-STATS:END-->
 
 **Review record: every app approved on both stores.** Five of five on the App Store and five of five on Google Play.
